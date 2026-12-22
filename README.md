@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Bhagavan Karri 👋
 
-<!--
-**karri-5/karri-5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Engineer building scalable data platforms, cloud solutions, and enterprise data pipelines.
 
-Here are some ideas to get you started:
+I'm passionate about solving complex data challenges and exploring how Data Engineering, Artificial Intelligence, and Machine Learning can work together to deliver meaningful business outcomes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Areas of Interest
+
+- Data Engineering & Cloud Architecture
+- AI & Machine Learning Engineering
+- Generative AI, RAG & Agentic AI
+- Data Governance, Lineage & Observability
+- Distributed Computing & Real Time Data Processing
+- Infrastructure Automation & MLOps
+
+### 🛠️ Technical Expertise
+
+- **Programming:** Python, SQL, PySpark
+- **Cloud Platforms:** GCP, Azure, AWS
+- **Data Platforms:** Databricks, Snowflake, BigQuery
+- **Data Engineering:** Apache Spark, Airflow, Kafka, Delta Lake
+- **AI & ML:** Vertex AI, MLflow, RAG, LLMs
+- **DevOps:** Terraform, Docker, Kubernetes, GitHub Actions
+
+### 🌱 Currently Working On
+
+- Building AI ready data platforms and intelligent data pipelines.
+- Developing AI agents for real world business use cases.
+- Exploring production grade Generative AI and MLOps architectures.
+- Building open source projects that bridge Data Engineering and Artificial Intelligence.
+
+### 💡 My Philosophy
+
+Build with purpose. Automate intelligently. Keep learning.
+
+### 📫 Let's Connect
+
+Always open to technical discussions, collaborations, and innovative ideas in Data Engineering and AI.
